@@ -1,10 +1,7 @@
-# Gesture_Controlled_Mecanum_Wheel_Car
-A wireless robotic car controlled by hand gestures using an MPU6050 sensor and ESP32 microcontrollers. Its Mecanum wheels enable omnidirectional movement, while an ESP32-CAM provides real-time video surveillance through a web interface.
-
-# Gesture Controlled Mecanum Wheel Car 🚗
+ # Gesture Controlled Mecanum Wheel Car 🚗
 
 ## 1. Introduction
-The Gesture Controlled Mecanum Wheel Car is a wireless robotic vehicle that can be controlled using hand gestures instead of traditional remote controls or joysticks. It uses an MPU6050 sensor to detect hand movements and ESP32 microcontrollers to transmit and process control signals. Mecanum wheels allow the car to move in multiple directions.
+The Gesture-Controlled Mecanum Wheel Car is a wireless robotic vehicle that can be controlled using hand gestures instead of traditional remote controls or joysticks. It uses an MPU6050 sensor to detect hand movements and ESP32 microcontrollers to transmit and process control signals. Mecanum wheels allow the car to move in multiple directions. An ESP32-CAM provides real-time video surveillance through a web interface.
 
 ## 2. Objectives
 - To develop a hand gesture-controlled robotic vehicle.
